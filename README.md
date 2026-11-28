@@ -18,10 +18,6 @@ Image and video generation backend for Hermes Agent: two auth routes, a per-gene
 Social roleplay platform on Roblox, Aug 2024 – Jan 2026. I owned the product and the stack: a 29-page Next.js dashboard and an Express/MongoDB backend with job queues and workers. Team of four.
 `Next.js` · `React 19` · `three.js` · `Express` · `MongoDB` · `BullMQ`
 
-**Auahi** (Roblox)
-A community I acquired at ~25,000 members, rebuilt with new places, events and monetisation, and sold at 27,000+.
-`Luau` · `product` · `community`
-
 ## Before that
 
 Discord bots from 2017, a Minecraft network where I started as staff and ended up co-owner, and dashboards in between. Self-taught since 13.
