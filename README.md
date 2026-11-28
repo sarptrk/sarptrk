@@ -1,8 +1,8 @@
 # Sarp Turker
 
-Creative industries student in Berlin who ships software. I've bought and rebuilt a Roblox community, owned and ran a full-stack platform, and now build agent tooling and 3D prototypes.
+Creative industries student in Berlin who ships software. I've bought and rebuilt a Game community, owned and ran a full-stack platform, and now build agent tooling and 3D prototypes.
 
-Currently studying Creative Industries Management at SRH Berlin, and looking for a Werkstudent role where product, design and code meet.
+Currently studying Creative Industries Management.
 
 ## Selected work
 
