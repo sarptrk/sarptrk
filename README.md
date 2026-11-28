@@ -14,7 +14,7 @@ VR focus-group prototype for spatial design. An architect studio and a phone app
 Image and video generation backend for Hermes Agent: two auth routes, a per-generation cost cap that refuses instead of guessing, and an auto model router. ~1,500 tests, CI, MIT.
 `Python` · `REST` · `CLI`
 
-**Santoro** (private repo)
+**[Santoro](https://santororoblox.com)** · source private
 Social roleplay platform on Roblox, Aug 2024 – Jan 2026. I owned the product and the stack: a 29-page Next.js dashboard and an Express/MongoDB backend with job queues and workers. Team of four.
 `Next.js` · `React 19` · `three.js` · `Express` · `MongoDB` · `BullMQ`
 
