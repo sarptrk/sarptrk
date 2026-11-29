@@ -26,6 +26,3 @@ Discord bots from 2017, a Minecraft network where I started as staff and ended u
 
 AI agents are part of my toolchain, not a shortcut: this profile's repos are built and reviewed that way, and I own the design and what ships. A working prototype over a spec, every time.
 
-## Elsewhere
-
-[LinkedIn](https://linkedin.com/in/sarp-turker-a57601397) · [email](mailto:sarp.turker@hotmail.com)
