@@ -1,6 +1,6 @@
 # Sarp Turker
 
-I'm Sarp. I started out writing Discord bots, helped run a Minecraft network, bought, rebuilt and sold a Roblox game with a partner, and now I build AI agents. Currently studying Creative Industries Management student in Berlin who ships software, games, agents.
+I'm Sarp. I started out writing Discord bots, helped run a Minecraft network, bought, rebuilt and sold a Roblox games, and now I build AI agents. Currently studying Creative Industries Management student in Berlin who ships software, games, agents.
 
 ## Selected work
 
