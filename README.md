@@ -1,8 +1,6 @@
 # Sarp Turker
 
-Creative industries student in Berlin who ships software. I've bought and rebuilt a Game community, owned and ran a full-stack platform, and now build agent tooling and 3D prototypes.
-
-Currently studying Creative Industries Management.
+I'm Sarp. I started out writing Discord bots, helped run a Minecraft network, bought, rebuilt and sold a Roblox game with a partner, and now I build AI agents. Currently studying Creative Industries Management student in Berlin who ships software, games, agents.
 
 ## Selected work
 
@@ -17,10 +15,6 @@ Image and video generation backend for Hermes Agent: two auth routes, a per-gene
 **[Santoro](https://santororoblox.com)** · source private
 Social roleplay platform on Roblox, Aug 2024 – Jan 2026. I owned the product and the stack: a 29-page Next.js dashboard and an Express/MongoDB backend with job queues and workers. Team of four.
 `Next.js` · `React 19` · `three.js` · `Express` · `MongoDB` · `BullMQ`
-
-## Before that
-
-Discord bots from 2017, a Minecraft network where I started as staff and ended up co-owner, and dashboards in between. Self-taught since 13.
 
 ## How I work
 
